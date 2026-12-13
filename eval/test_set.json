@@ -1,0 +1,50 @@
+[
+  {
+    "question": "According to the review, what wave-power density does the ocean offer, and how does the availability of wave power compare with wind and solar?",
+    "expected_terms": ["2–3 kW/m2", "90% of the time", "20%–30%"],
+    "expected_page": 2,
+    "unanswerable": false
+  },
+  {
+    "question": "How much does the article estimate it costs to build an OpenCTD, and what commercial CTD price does it compare against?",
+    "expected_terms": ["US$600", "US$5,000"],
+    "expected_page": 2,
+    "unanswerable": false
+  },
+  {
+    "question": "Which open-source underwater vehicles are named as examples, and how can marine scientists use them?",
+    "expected_terms": ["Aruna", "LoCO", "tailored to their research needs"],
+    "expected_page": 3,
+    "unanswerable": false
+  },
+  {
+    "question": "What is a point absorber, and from which directions can it absorb wave energy?",
+    "expected_terms": ["small compared to a typical wavelength", "all directions"],
+    "expected_page": 3,
+    "unanswerable": false
+  },
+  {
+    "question": "How do the typical capacities of offshore wind turbines compare with land-based turbines in the overview?",
+    "expected_terms": ["3 MW and 5 MW", "1.5 MW to 3.0 MW"],
+    "expected_page": 7,
+    "unanswerable": false
+  },
+  {
+    "question": "What capacity was the Tofte osmotic power plant designed for, and at what capacity was it initially operating?",
+    "expected_terms": ["10 kW", "2–4 kW"],
+    "expected_page": 11,
+    "unanswerable": false
+  },
+  {
+    "question": "What was the Tofte osmotic power plant's measured electricity production in 2024?",
+    "expected_terms": [],
+    "expected_page": null,
+    "unanswerable": true
+  },
+  {
+    "question": "What maximum deployment depth did the Aruna ROV reach during its field trials?",
+    "expected_terms": [],
+    "expected_page": null,
+    "unanswerable": true
+  }
+]

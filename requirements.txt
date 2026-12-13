@@ -1,0 +1,14 @@
+langchain
+pypdf
+langchain-text-splitters
+tiktoken
+langchain-huggingface
+langchain-chroma
+sentence-transformers
+openai
+python-dotenv
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
